@@ -1,0 +1,14 @@
+{
+  "name": "semgrep-playground",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Semgrep CLI / Supply Chain playground (PHP todo app)",
+  "scripts": {
+    "semgrep:scan": "semgrep scan --config auto .",
+    "semgrep:ci": "semgrep ci",
+    "semgrep:supply-chain": "semgrep ci --supply-chain"
+  },
+  "dependencies": {
+    "lodash": "4.17.21"
+  }
+}

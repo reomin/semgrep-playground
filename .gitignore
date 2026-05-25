@@ -1,0 +1,10 @@
+.DS_Store
+
+# Local todo storage
+/data/todos.json
+
+# Node
+/node_modules/
+/npm-debug.log*
+/yarn-debug.log*
+/yarn-error.log*
