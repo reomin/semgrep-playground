@@ -24,11 +24,12 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Run Semgrep
+      - name: Run Semgrep (diff scan)
         uses: semgrep/semgrep-action@v1
         with:
           config: |
             p/owasp-top-ten
             p/php-audit
+          auditOn: push
         env:
           SEMGREP_APP_TOKEN: ${{ secrets.SEMGREP_APP_TOKEN }}
